@@ -1,0 +1,10 @@
+Server Support => https://discord.gg/Tpwgkj9gzj
+
+System Bot V3 By => Code Nexus <=
+
+ADMIN COMMAND
+- add giveaway
+- edit giveaway
+- delete giveaway
+- auto reation remove
+- auto reaction room
